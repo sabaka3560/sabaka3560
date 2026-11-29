@@ -45,11 +45,11 @@ I build systems in **Go** and **TypeScript**, from high-concurrency APIs to agen
 ### Latest writing
 
 <!-- posts:start -->
+- [Diagnose Before You Dispatch: Building Blossom, a Re-KYC Agent Suite on AWS](https://blogs.tanmaybohra.com/posts/diagnose-before-you-dispatch-blossom-rekyc-agents/)
 - [Nobody Clicks the Feature. That Does Not Make It Cheap to Remove.](https://blogs.tanmaybohra.com/posts/feature-retirement-dependency-cost/)
 - [Two Invoice Files Can Be One Bill. One Number Can Be Two Bills.](https://blogs.tanmaybohra.com/posts/invoice-identity-aliases/)
 - [The User Clicked Cancel. Did the Work Actually Stop?](https://blogs.tanmaybohra.com/posts/cancellation-stop-path/)
 - [BICO Wants AI-Ready Instruments. Readiness Needs More Than an API.](https://blogs.tanmaybohra.com/posts/bico-instrument-physical-state/)
-- [Molten Turns Holdings Into Cash. A Partial Exit Answers a Narrow Question.](https://blogs.tanmaybohra.com/posts/molten-partial-exit-valuation-evidence/)
 <!-- posts:end -->
 
 <picture>
