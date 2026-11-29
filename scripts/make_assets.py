@@ -64,6 +64,7 @@ CARDS = [
     ("zupabilling", "ZupaBilling · Countersign", "LIVE", "Checks a seller with live Google evidence and signs the exact cart before an AI agent can pay. Paytm × Etriq AI Hackathon Finals.", ["Agent payments", "Ed25519", "MCP"]),
     ("auditflow", "AuditFlow", "LIVE", "Define audit checks, upload documents; an AI agent runs the workflow and returns a compliance report.", ["AI workflow", "Compliance"]),
     ("travel-refund", "Travel Refund Assurance", "CODE", "Reconstructs the airline refund a passenger was owed under the fare rules in force, with evidence behind every rupee. No LLM in the math.", ["Python", "FastAPI", "Deterministic"]),
+    ("blossom", "Blossom · re-KYC agent suite", "CODE", "Six AI agents work out why a merchant's re-KYC file is stuck before anyone is sent to the shop. Paytm Build for India 2026.", ["Bedrock", "Multi-agent", "Voice"]),
     ("procurement", "Procurement Agent · Zinc &amp; Steel", "CODE", "Live market data, tariff resolution and landed cost, turned into buy / when / where recommendations with probabilities.", ["Python", "Forecasting", "Agents"]),
     ("salonflow", "SalonFlow", "CODE", "Mobile-first field sales CRM for salon distributors: leads, demos, purchase orders and dispatch with role-based access.", ["React 19", "TanStack", "Supabase"]),
     ("nekomachi", "Nekomachi", "PLAY", "A 3D rooftop cat runner in the browser. Installable, works offline, world leaderboard.", ["Three.js", "PWA", "Game"]),

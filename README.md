@@ -18,6 +18,7 @@ I build systems in **Go** and **TypeScript**, from high-concurrency APIs to agen
 
 ### Open source
 
+<a href="https://github.com/sabaka3560/blossom-rekyc-agent"><img src="assets/card-blossom.svg" width="49%" alt="Blossom · re-KYC agent suite"></a>
 <a href="https://github.com/sabaka3560/procurement-agent-zinc-steel"><img src="assets/card-procurement.svg" width="49%" alt="Procurement Agent · Zinc & Steel"></a>
 <a href="https://github.com/sabaka3560/salonflow"><img src="assets/card-salonflow.svg" width="49%" alt="SalonFlow"></a>
 
